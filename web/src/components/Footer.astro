@@ -59,7 +59,7 @@ const year = new Date().getFullYear();
       <h2>Navegación</h2>
       <ul>
         <li><a href="/" title={linkTitles.home}>Inicio</a></li>
-        {nav.map((item) => (
+        {nav.filter((item) => !("external" in item)).map((item) => (
           <li><a href={item.to} title={item.title}>{item.label}</a></li>
         ))}
         <li><a href="/preguntas-frecuentes" title={linkTitles.faq}>Preguntas frecuentes</a></li>

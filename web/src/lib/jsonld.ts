@@ -1,6 +1,7 @@
 import {
   faqCapacitaciones,
   faqGeneral,
+  faqHome,
   faqPrograma,
   negocio,
   origin,
@@ -297,6 +298,7 @@ export function getClaseJsonLd(description: string): Schema {
 }
 
 export const faqSchemas = {
+  home: (url: string) => buildFaqPageJsonLd({ items: faqHome, url }),
   programa: (url: string) => buildFaqPageJsonLd({ items: faqPrograma, url }),
   general: (url: string) => buildFaqPageJsonLd({ items: faqGeneral, url }),
   capacitaciones: (url: string) => buildFaqPageJsonLd({ items: faqCapacitaciones, url }),

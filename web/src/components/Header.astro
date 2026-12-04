@@ -10,16 +10,21 @@ const current = Astro.url.pathname.replace(/\/$/, "") || "/";
 
     <nav aria-label="Navegación principal" class="site-nav">
       {
-        nav.map((item) => (
-          <a
-            href={item.to}
-            title={item.title}
-            class={current === item.to ? "is-active" : undefined}
-            aria-current={current === item.to ? "page" : undefined}
-          >
-            {item.label}
-          </a>
-        ))
+        nav.map((item) => {
+          const external = "external" in item && item.external;
+          return (
+            <a
+              href={item.to}
+              title={item.title}
+              class={!external && current === item.to ? "is-active" : undefined}
+              aria-current={!external && current === item.to ? "page" : undefined}
+              target={external ? "_blank" : undefined}
+              rel={external ? "noopener noreferrer" : undefined}
+            >
+              {item.label}
+            </a>
+          );
+        })
       }
     </nav>
 
@@ -57,9 +62,19 @@ const current = Astro.url.pathname.replace(/\/$/, "") || "/";
   <div class="site-header__mobile">
     <nav aria-label="Navegación móvil" class="container-page">
       {
-        nav.map((item) => (
-          <a href={item.to} title={item.title}>{item.label}</a>
-        ))
+        nav.map((item) => {
+          const external = "external" in item && item.external;
+          return (
+            <a
+              href={item.to}
+              title={item.title}
+              target={external ? "_blank" : undefined}
+              rel={external ? "noopener noreferrer" : undefined}
+            >
+              {item.label}
+            </a>
+          );
+        })
       }
       <a
         class="btn btn--primary"

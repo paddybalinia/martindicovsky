@@ -79,6 +79,7 @@ export const linkTitles = {
   linkedin: "LinkedIn de Martín Dicovsky",
   spotify: "Escuchar Protagonistas Podcast en Spotify",
   designer: "Sitio web de Patricio Baliña",
+  joriki: "Joriki",
 } as const;
 
 export const nav = [
@@ -89,6 +90,12 @@ export const nav = [
   { to: "/testimonios", label: "Testimonios", title: linkTitles.testimonios },
   { to: "/podcast", label: "Podcast", title: linkTitles.podcast },
   { to: "/contacto", label: "Contacto", title: linkTitles.contacto },
+  {
+    to: "https://joriki.martindicovsky.com.ar",
+    label: "Joriki",
+    title: linkTitles.joriki,
+    external: true,
+  },
 ] as const;
 
 export const pasos = [
@@ -126,12 +133,67 @@ export const noEsPara = [
 
 export const testimonios = [
   {
+    name: "Federico Fogel",
+    quote:
+      "Martín es, antes que nada, una gran persona, y además un gran profesional. Tuve el placer de que me acompañara en un proceso de coaching 1:1, donde me ayudó a destrabar desafíos que venía teniendo en el liderazgo de mi equipo. La experiencia fue tan buena que lo invitamos a trabajar conceptos de liderazgo e inteligencia emocional con el resto del equipo. Fue muy valioso para darles herramientas a todos los líderes y alinearnos en el tipo de liderazgo que queríamos para la organización. 100% recomendable.",
+  },
+  {
+    name: "Facundo Guzzetti",
+    quote:
+      "Excelente profesional. Como empresario, muchas veces te encontrás tomando decisiones solo y tapado por el día a día; su acompañamiento te ordena la cabeza y te baja a tierra los objetivos. Lo que más destaco es el seguimiento real que hace: no te tira teoría suelta, sino que te ayuda a ejecutar, medir y sostener los cambios en el tiempo. Un antes y un después para mi negocio y mi forma de liderar. ¡Súper recomendable!",
+  },
+  {
+    name: "Martín Sarmiento",
+    quote:
+      "Buscaba un coach ontológico y encontrar a Martín fue un gran acierto! Con un acompañamiento muy humano, me dio grandes herramientas para gestionar mejor mis hábitos y mi vida profesional.",
+  },
+  {
+    name: "Ornella C. Grassi",
+    quote:
+      "Me sirvió mucho el coaching de Martín para poder desempeñarme mejor en el trabajo. Recomiendo, es un gran profesional.",
+  },
+  {
+    name: "Marta Fernández",
+    quote:
+      "Mi nombre es Marta, vivo en El Calafate y hace años ya que conozco a Martín. Él es una persona excepcional, con una calidad humana enorme, comprometido, empático y con una capacidad increíble para generar confianza. Su vocación y el amor que pone en su trabajo hacen que acompañe cada proceso con una mirada humana, cercana y genuina. Le tengo un cariño y una estima enormes, porque incluso después de tantos años sigue acompañándome, sin esperar nada a cambio. Eso habla de la gran persona que es. Si estás buscando cambiar, crecer, superarte o alcanzar tus objetivos, Martín es el coach indicado. Lo recomiendo de corazón, tanto por su profesionalismo como por su calidad humana.",
+  },
+  {
+    name: "Carla Costa",
+    quote:
+      "Hace tres años compartiendo un camino de aprendizaje y transformación. Un proceso en el que he crecido y en el que Martín me ha brindado herramientas para aprender a mirarme, valorarme, amarme y elegirme. Creo que invertir en nosotros es una de las mejores decisiones que podemos tomar. Por eso, recomiendo a Martín para acompañar en ese camino de crecimiento personal. Gracias, Martín, por acompañarme en este camino que seguimos construyendo. Porque siempre hay algo nuevo que aprender, descubrir y transformar. ¡Vamos por más!",
+  },
+  {
+    name: "Micaela Bellati",
+    quote:
+      "¡Excelente acompañamiento en mi desarrollo personal! Me sentí muy escuchada, cómoda y con herramientas concretas que me motivaron muchísimo desde el primer día. Gracias :)",
+  },
+  {
+    name: "Ingrid Boedo",
+    quote:
+      "Martín me ayudó en mi proceso personal con las herramientas que me brindó y con su acompañamiento continuo. Recomiendo la experiencia si te encuentras en el camino de conocimiento personal. ¡Gracias!",
+  },
+  {
+    name: "Federico Marino",
+    quote:
+      "Quiero agradecerte Martín por acompañarme en un momento emocional y sentimental complicado. Tus herramientas y aportes me ayudaron mucho a atravesarlo con más calma y claridad. Valoro mucho tu apoyo y lo recomiendo con gratitud.",
+  },
+  {
+    name: "Bautista Tassara",
+    quote:
+      "¡Muy buen profesional! Resolvimos algo que me estaba quitando paz mental en una sola sesión. Súper recomendado.",
+  },
+  {
+    name: "Pablo Aban",
+    quote:
+      "¡Un genio Martín! Súper presente en el acompañamiento. ¡Recomendado!",
+  },
+  {
     name: "Judith Medina",
     quote:
       "Mis sesiones con martin me ayudaron a valorarme, fortalecerme, mejorar mi autoestima. Me llevo herramientas en cada sesión. Lectura agradable y sobre todo amor propio.",
   },
   {
-    name: "Lenny Lennards",
+    name: "Leandro Turco",
     quote:
       "La ayuda de Martín fue fundamental para que pudiera encontrar mi verdadero potencial y aprendiera a explotarlo, tanto en lo profesional como en lo personal. Soy hoy una mejor versión de mí mismo gracias a sus consejos, su visión, su capacidad de desafiar mis creencias limitantes y las herramientas que fue proporcionándome para cada reto que hubo que superar.",
   },
@@ -141,7 +203,7 @@ export const testimonios = [
       "Martin, ha sido netamente luz, en el momento q atravesaba. Con las herramientas q me dejó, me manejo cotidianamente y aunque todo lleva un proceso, entendí q había elegido bien a mi coach. A pesar q estoy muy bien, él siempre está presente, con un audio un mensaje, para saber cómo sigue mi existencia 🤗! Gracias por estar en mi vida Martín!!!!😊",
   },
   {
-    name: "Antonio G",
+    name: "Antonio G. Manzano",
     quote:
       "La sesión con Martín fue muy natural. Hablamos de todo un poco, ya que en ese momento yo estaba concretando varios proyectos. Además, Martín es un profesional que te acompaña incluso fuera de la sesión. Lo recomiendo al 100%.",
   },
@@ -191,8 +253,16 @@ export const faqPrograma = [
   },
 ];
 
-export const faqGeneral = [
+export const faqHome = [
   ...faqPrograma,
+  {
+    q: "¿Quién es Martín Dicovsky y qué formación tiene?",
+    a: "Soy Coach certificado y creador del Método S.I.A. Me formé como Certified Insight Coach (Life Coach) en The Insight Coaching Academy (programa acreditado por ACTO – Association of Coach Training Organizations) y como Coach Organizacional en la Universidad de San Andrés (UdeSA). Además, asistí al seminario internacional Unleash the Power Within (UPW) de Tony Robbins en Londres y fui incluido en los listados Top 15 Coaches in Buenos Aires de Influence Digest en 2022 y 2023. Combino esta formación con herramientas prácticas que primero apliqué en mi propia vida y hoy acompaño a implementar tanto en procesos 1:1 online como en capacitaciones ejecutivas para organizaciones.",
+  },
+];
+
+export const faqGeneral = [
+  ...faqHome,
   {
     q: "¿Cómo es la primera videollamada?",
     a: "Es una charla directa, sin venta agresiva. Me contás tu situación, te devuelvo una lectura honesta y, si tiene sentido, te explico cómo sería trabajar juntos con el Método S.I.A.",
