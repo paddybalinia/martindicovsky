@@ -6,7 +6,7 @@ import TestimonialCard from "../components/TestimonialCard.astro";
 import Faq from "../components/Faq.astro";
 import CtaBand from "../components/CtaBand.astro";
 import {
-  faqPrograma,
+  faqHome,
   linkTitles,
   origin,
   paraQuien,
@@ -25,7 +25,7 @@ const description =
   title={title}
   description={description}
   path="/"
-  jsonLd={[faqSchemas.programa(`${origin}/`)]}
+  jsonLd={[faqSchemas.home(`${origin}/`)]}
 >
   <section class="hero-home">
     <div class="container-page hero-home__grid">
@@ -156,7 +156,7 @@ const description =
           <a class="link-accent" href="/preguntas-frecuentes" title={linkTitles.faq}>Ver todas las preguntas frecuentes</a>
         </p>
       </div>
-      <Faq items={faqPrograma} />
+      <Faq items={faqHome} />
     </div>
   </Section>
 
